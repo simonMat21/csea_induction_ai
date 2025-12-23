@@ -1,0 +1,769 @@
+[
+  {
+    "text": "Enjoys quiet evenings reading or cooking something new for friends.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "Always looking for ways to improve myself and help others grow too.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "If you disagree with me, you’re just wrong. Simple as that.",
+    "flag": "red",
+    "label": "toxic"
+  },
+  {
+    "text": "Photography addict who finds beauty in ordinary places.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "Every day I wake up thankful for another chance to do better.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "I’m not arrogant, I just know I’m better than most people I meet.",
+    "flag": "red",
+    "label": "narcissistic"
+  },
+  {
+    "text": "Work hard, stay humble, and make people smile — that’s my motto.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "Can’t stop checking who liked my latest post, I think I’m obsessed.",
+    "flag": "yellow",
+    "label": "cringe"
+  },
+  {
+    "text": "Laugh often, love deeply, and forgive quickly.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "If you can’t match my energy, you probably don’t deserve me anyway.",
+    "flag": "red",
+    "label": "toxic"
+  },
+
+  {
+    "text": "Just another traveler chasing sunsets and stories.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "I build people up, not tear them down. Life’s too short for drama.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "When people don’t admire me, I know they’re just jealous.",
+    "flag": "red",
+    "label": "narcissistic"
+  },
+  {
+    "text": "Trying to balance work, goals, and peace of mind.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "I’m too real for most of you. That’s not my problem.",
+    "flag": "red",
+    "label": "toxic"
+  },
+  {
+    "text": "Dog lover, music junkie, and unashamed coffee addict.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "I don’t follow trends; trends follow me.",
+    "flag": "yellow",
+    "label": "narcissistic"
+  },
+  {
+    "text": "My playlist is just as chaotic as my sleep schedule.",
+    "flag": "yellow",
+    "label": "cringe"
+  },
+  {
+    "text": "Believe in good vibes, boundaries, and honest conversations.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "If someone talks behind my back, that’s where they belong.",
+    "flag": "red",
+    "label": "toxic"
+  },
+
+  {
+    "text": "Work in progress. Learning to let go of perfection.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "Cooking and doodling are my two therapy sessions.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "I can’t help being everyone’s favorite. It’s a gift.",
+    "flag": "red",
+    "label": "narcissistic"
+  },
+  {
+    "text": "Dreaming big and working hard — one day at a time.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "Why take advice from anyone when I’m already doing fine on my own?",
+    "flag": "yellow",
+    "label": "narcissistic"
+  },
+  {
+    "text": "Life’s messy, but so is art.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "People should really try harder to impress me.",
+    "flag": "red",
+    "label": "narcissistic"
+  },
+  {
+    "text": "Posting selfies daily because confidence is key (and fun).",
+    "flag": "yellow",
+    "label": "cringe"
+  },
+  {
+    "text": "Fitness, focus, and faith keep me grounded.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "If I don’t like you, I’ll make sure you know.",
+    "flag": "red",
+    "label": "toxic"
+  },
+
+  {
+    "text": "Nature lover who finds peace in silence and green spaces.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "Here for the memes and deep talks.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "If being real makes me the bad guy, so be it.",
+    "flag": "red",
+    "label": "toxic"
+  },
+  {
+    "text": "Chasing sunsets with a camera in hand.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "Stop doubting yourself; you’ve got this.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "I shine so bright, it makes people uncomfortable.",
+    "flag": "yellow",
+    "label": "narcissistic"
+  },
+  {
+    "text": "Totally normal person posting daily affirmations and mirror selfies.",
+    "flag": "yellow",
+    "label": "cringe"
+  },
+  {
+    "text": "Kindness costs nothing but changes everything.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "If you’re not adding value to my life, you’re a distraction.",
+    "flag": "red",
+    "label": "toxic"
+  },
+  {
+    "text": "Always tired but still smiling.",
+    "flag": "green",
+    "label": "neutral"
+  },
+
+  {
+    "text": "I wake up every day grateful and curious.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "My laugh is louder than your opinion.",
+    "flag": "yellow",
+    "label": "cringe"
+  },
+  {
+    "text": "I only surround myself with high-value people like me.",
+    "flag": "red",
+    "label": "narcissistic"
+  },
+  {
+    "text": "Gardening and journaling keep me sane.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "Too blessed to be stressed.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "I don’t need validation; I am the validation.",
+    "flag": "yellow",
+    "label": "narcissistic"
+  },
+  {
+    "text": "Life’s a game and I always play to win.",
+    "flag": "yellow",
+    "label": "narcissistic"
+  },
+  {
+    "text": "Spreading good energy wherever I can.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "You’re only as real as your follower count.",
+    "flag": "red",
+    "label": "toxic"
+  },
+  {
+    "text": "My heart belongs to music, laughter, and family brunches.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "Always trying to be kind, even on hard days.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "Believes laughter and food can fix almost anything.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "Success isn’t optional; it’s expected from me.",
+    "flag": "yellow",
+    "label": "narcissistic"
+  },
+  {
+    "text": "I’m not cold; I just stopped explaining myself to people.",
+    "flag": "red",
+    "label": "toxic"
+  },
+  {
+    "text": "Living simply, loving deeply, laughing often.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "You can’t compete where you don’t compare.",
+    "flag": "red",
+    "label": "narcissistic"
+  },
+  {
+    "text": "I’m that friend who always brings snacks and sarcasm.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "My standards are higher than your confidence.",
+    "flag": "yellow",
+    "label": "narcissistic"
+  },
+  {
+    "text": "Every scar tells a story worth sharing.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "I’ll always put myself first; that’s not selfish, it’s survival.",
+    "flag": "yellow",
+    "label": "neutral"
+  },
+
+  {
+    "text": "Still learning how to put peace above attention.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "If I offend you, you probably deserved it.",
+    "flag": "red",
+    "label": "toxic"
+  },
+  {
+    "text": "Coffee in one hand, optimism in the other.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "My confidence intimidates people — that’s their problem.",
+    "flag": "yellow",
+    "label": "narcissistic"
+  },
+  {
+    "text": "If being picky about people is wrong, I don’t want to be right.",
+    "flag": "yellow",
+    "label": "toxic"
+  },
+  {
+    "text": "Find joy in small victories every day.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "Just here to vibe and post travel pics.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "You can’t handle my honesty — I’m too real for you.",
+    "flag": "red",
+    "label": "toxic"
+  },
+  {
+    "text": "Trying to make peace with imperfection.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "If you’re not obsessed with your own life, you’re doing it wrong.",
+    "flag": "yellow",
+    "label": "cringe"
+  },
+
+  {
+    "text": "Happiness is homemade — literally, I bake to relax.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "I don’t chase; I attract. That’s energy 101.",
+    "flag": "yellow",
+    "label": "cringe"
+  },
+  {
+    "text": "People who left were never meant to stay.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "Born to stand out, not to fit in.",
+    "flag": "yellow",
+    "label": "narcissistic"
+  },
+  {
+    "text": "Being real has cost me connections, but I sleep well at night.",
+    "flag": "yellow",
+    "label": "neutral"
+  },
+  {
+    "text": "Spending the weekend planting herbs and ignoring notifications.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "I motivate, I inspire, I dominate.",
+    "flag": "yellow",
+    "label": "narcissistic"
+  },
+  {
+    "text": "I don’t need to change; the world needs to adapt.",
+    "flag": "red",
+    "label": "narcissistic"
+  },
+  {
+    "text": "Calm mind, kind heart, and clean kitchen — priorities.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "The less I speak, the more powerful I become.",
+    "flag": "yellow",
+    "label": "toxic"
+  },
+
+  {
+    "text": "Always trying to see the best in people.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "Life’s better when you don’t overthink every message.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "If you doubt me, prepare to watch me prove you wrong.",
+    "flag": "yellow",
+    "label": "narcissistic"
+  },
+  {
+    "text": "I don’t forgive easily. Once you cross me, you’re done.",
+    "flag": "red",
+    "label": "toxic"
+  },
+  {
+    "text": "Books, plants, and rainy days are my comfort zone.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "My glow intimidates people who live in shade.",
+    "flag": "yellow",
+    "label": "narcissistic"
+  },
+  {
+    "text": "Trying to grow, not just go through life.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "You can’t talk about class when you have none.",
+    "flag": "red",
+    "label": "toxic"
+  },
+  {
+    "text": "I only take advice from people doing better than me.",
+    "flag": "yellow",
+    "label": "neutral"
+  },
+  {
+    "text": "A little messy, a little mindful — perfectly human.",
+    "flag": "green",
+    "label": "healthy"
+  },
+
+  {
+    "text": "My confidence isn’t arrogance; it’s recognition of effort.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "You wish you had my mindset.",
+    "flag": "yellow",
+    "label": "narcissistic"
+  },
+  {
+    "text": "Taking one deep breath at a time.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "If I stop texting, take the hint.",
+    "flag": "red",
+    "label": "toxic"
+  },
+  {
+    "text": "A kind word can literally change someone’s whole day.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "Some people just exist, while others, like me, inspire.",
+    "flag": "yellow",
+    "label": "narcissistic"
+  },
+  {
+    "text": "Learning to love the process, not just the outcome.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "Every mirror selfie deserves appreciation.",
+    "flag": "yellow",
+    "label": "cringe"
+  },
+  {
+    "text": "If I can’t be the best, I won’t bother at all.",
+    "flag": "red",
+    "label": "toxic"
+  },
+  {
+    "text": "Smiling often even when no one’s watching.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "I find joy in small things — a good cup of tea, the sound of rain, and quiet conversations that make you forget time exists. I try to live with gratitude every day.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "Sometimes I overthink everything, from the way I said hello to what I’ll do next year, but I’m learning to accept that uncertainty is part of the process.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "If you betray my trust once, I’ll never forget it. People call me cold, but I just learned not to let anyone get that close twice.",
+    "flag": "red",
+    "label": "toxic"
+  },
+  {
+    "text": "I love sharing creative ideas and working on projects that bring people together. Kindness and purpose make life feel meaningful to me.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "I know my worth, and I refuse to settle for anything less than excellence. Some call it pride, I call it self-awareness.",
+    "flag": "yellow",
+    "label": "narcissistic"
+  },
+  {
+    "text": "Most weekends are for cooking experiments, long walks with podcasts, and catching up with friends who remind me who I am beyond my work.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "Everyone says I’m too confident, but why hide the fact that I always get what I want? I’ve earned every ounce of admiration I receive.",
+    "flag": "red",
+    "label": "narcissistic"
+  },
+  {
+    "text": "I post motivational quotes because they remind me to stay on track. Maybe they’re cliché, but sometimes clichés help keep us sane.",
+    "flag": "yellow",
+    "label": "cringe"
+  },
+  {
+    "text": "I’ve made mistakes, but I choose to grow instead of running from them. Every version of me is still trying to be better than yesterday.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "I don’t compete with others, I just focus on improving what I bring to the table. If that intimidates people, that’s on them, not me.",
+    "flag": "yellow",
+    "label": "narcissistic"
+  },
+
+  {
+    "text": "Art, travel, and deep talks light up my world. I love connecting with people who value experiences more than appearances.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "If I sense negativity, I cut it off without hesitation. My peace matters more than pleasing anyone who doesn’t deserve my time.",
+    "flag": "yellow",
+    "label": "neutral"
+  },
+  {
+    "text": "I can’t help but notice that most people don’t think on my level. It’s not arrogance — it’s just the truth of how things usually go.",
+    "flag": "red",
+    "label": "narcissistic"
+  },
+  {
+    "text": "Even on bad days, I remind myself that there’s always a reason to smile — a small kindness, a song, or just the comfort of breathing deeply.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "I stopped expecting people to see my value; I just show it and let the results speak. That’s how strength is built — quietly.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "People love to criticize me, but they could never live my life or handle my drive. I was made to lead, not follow.",
+    "flag": "red",
+    "label": "narcissistic"
+  },
+  {
+    "text": "Some days I feel like shouting my thoughts into the void just to see if anyone resonates. Other days, I’m fine being invisible and peaceful.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "I hate fake positivity. If life’s tough, say it. Pretending everything’s perfect is just another form of lying.",
+    "flag": "yellow",
+    "label": "toxic"
+  },
+  {
+    "text": "Kindness doesn’t make you weak; it just means you’ve mastered strength that doesn’t need to shout.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "My life might seem boring from the outside, but it’s full of meaning to me — slow evenings, long talks, and learning to listen more.",
+    "flag": "green",
+    "label": "neutral"
+  },
+
+  {
+    "text": "I love myself enough to be alone when necessary. That’s not loneliness; it’s clarity.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "I’m honestly too real for most of the people I meet. They think confidence is arrogance because they’ve never felt power inside themselves.",
+    "flag": "yellow",
+    "label": "narcissistic"
+  },
+  {
+    "text": "Nothing beats early mornings, soft playlists, and a fresh notebook page waiting to be filled with new goals and messy dreams.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "I’m not toxic; people are just too sensitive. If you can’t take the truth, you shouldn’t ask me for my opinion.",
+    "flag": "red",
+    "label": "toxic"
+  },
+  {
+    "text": "I document my fitness journey online, not to brag but to stay accountable. It’s messy, honest, and part of who I’m becoming.",
+    "flag": "yellow",
+    "label": "cringe"
+  },
+  {
+    "text": "Life’s taught me that not everyone clapping for you wants you to win. That’s why I move in silence now.",
+    "flag": "yellow",
+    "label": "neutral"
+  },
+  {
+    "text": "If everyone in the room hates me, I must be doing something right. I’m not built for mediocrity or approval.",
+    "flag": "red",
+    "label": "narcissistic"
+  },
+  {
+    "text": "I enjoy creating playlists for every mood — calm Sundays, motivation Mondays, and slow evenings when you need to breathe again.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "I may not be perfect, but I’d rather be real than pretend like most people do just to fit in.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "You’ll never catch me apologizing for being myself. The loud ones always get misunderstood first.",
+    "flag": "yellow",
+    "label": "toxic"
+  },
+
+  {
+    "text": "I think people should talk about their emotions more. Pretending to be fine just leaves everyone exhausted.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "I love how small, consistent habits can shape who we become. Progress isn’t loud — it’s quiet discipline every single day.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "My selfies get more engagement than most people’s achievements. That’s not my fault; it’s charisma.",
+    "flag": "red",
+    "label": "narcissistic"
+  },
+  {
+    "text": "Sometimes I post things that make no sense just because I like the vibe. Not everything needs to be deep.",
+    "flag": "yellow",
+    "label": "cringe"
+  },
+  {
+    "text": "If you can’t match my energy, step aside. I attract success, not excuses.",
+    "flag": "yellow",
+    "label": "narcissistic"
+  },
+  {
+    "text": "I use journaling to remind myself that surviving the day is sometimes enough. Small victories matter more than they seem.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "I love debates but hate when people turn them into ego battles. We can disagree and still respect each other.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "When someone disrespects me, I make sure they remember why they shouldn’t have tried in the first place.",
+    "flag": "red",
+    "label": "toxic"
+  },
+  {
+    "text": "I admire people who stay humble no matter how much they grow. It shows real strength and balance.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "If they’re not talking about me, they’re thinking about me. Either way, I win.",
+    "flag": "red",
+    "label": "narcissistic"
+  },
+
+  {
+    "text": "Morning runs give me clarity. It’s not just about fitness — it’s therapy with sunrise and sweat.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "I’m learning that boundaries aren’t cold, they’re love directed inward. Protecting my peace is my priority.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "Every challenge is fuel for my ego. I never lose — I just make every failure part of my legend.",
+    "flag": "red",
+    "label": "narcissistic"
+  },
+  {
+    "text": "People think I’m rude because I don’t sugarcoat things. I call that being real, not toxic.",
+    "flag": "yellow",
+    "label": "toxic"
+  },
+  {
+    "text": "Sometimes my captions are a little dramatic, but hey, it makes people smile, and that’s reason enough for me.",
+    "flag": "yellow",
+    "label": "cringe"
+  },
+  {
+    "text": "The more I slow down, the more I notice how beautiful ordinary days can be — even the dull ones have meaning if you look close.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "I’ll always choose peace over being right. Winning arguments isn’t worth losing calmness.",
+    "flag": "green",
+    "label": "neutral"
+  },
+  {
+    "text": "If you cross me, good luck finding my forgiveness. I block, move on, and never look back.",
+    "flag": "red",
+    "label": "toxic"
+  },
+  {
+    "text": "I love creating routines that keep me grounded — coffee, journaling, stretching. It’s how I stay sane in a loud world.",
+    "flag": "green",
+    "label": "healthy"
+  },
+  {
+    "text": "Perfection suits me. I just don’t have the energy to pretend otherwise.",
+    "flag": "red",
+    "label": "narcissistic"
+  },
+  {
+    "text": "I like sexy people and I cannot lie.",
+    "flag": "red",
+    "label": "toxic"
+  }
+]
